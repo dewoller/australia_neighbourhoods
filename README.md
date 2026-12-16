@@ -5,3 +5,13 @@ The land-use profile surrounding a neighbourhood is a determinant of health and 
 This repository is the code used to:
 1) generate the summary, in PostGIS, and
 2) verify the summary, using R
+
+## Licence and attribution
+
+The code and the derived summary data are released under [CC BY 4.0](LICENSE).
+The input geographies (Mesh Blocks, remoteness areas, SEIFA) come from the
+Australian Bureau of Statistics, also under CC BY 4.0: © Commonwealth of Australia, ABS.
+
+Rendered analysis: https://dewoller.github.io/australia_neighbourhoods/
+
+Status: finished, archived December 2026.
